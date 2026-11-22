@@ -1,0 +1,30 @@
+== SHA-256 ==
+bb4eb354814eb40b0bbba201f06aa8bd3232c5782c036bccceba1c6884cbab6c  evidence/phase1/E1-broker-capture-20261116T002949Z.pcap
+
+== MQTT CONNECT (cleartext credentials) ==
+frame.time_utc	ip.src	eth.src	mqtt.clientid	mqtt.username	mqtt.passwd
+2026-11-16T00:28:04.277189000Z	172.28.0.31	8a:24:fc:59:81:f4	frontdoor_lock-fw1.0.0	frontdoor	lock1234
+2026-11-16T00:28:36.129385000Z	172.28.0.20	5a:85:e2:55:43:05	23kmOCMyjl0bC6bhyJVpLV	homeassistant	homeassistant
+2026-11-16T00:28:36.170465000Z	172.28.0.20	5a:85:e2:55:43:05	1g1PjxxJ3AOqGnEs5scRUX	homeassistant	homeassistant
+2026-11-16T00:29:02.804886000Z	172.28.0.2	42:9a:5e:f3:f4:7f	test-client	homeassistant	homeassistant
+2026-11-16T00:29:07.867611000Z	172.28.0.2	fa:8d:d5:fe:a8:d2	test-client	homeassistant	homeassistant
+
+== MQTT PUBLISH ==
+frame.time_utc	ip.src	ip.dst	mqtt.retain	mqtt.topic	mqtt.msg_text
+2026-11-16T00:28:04.279724000Z	172.28.0.31	172.28.0.10	True	home/frontdoor_lock/availability	online
+2026-11-16T00:28:04.279826000Z	172.28.0.31	172.28.0.10	True True	homeassistant/lock/frontdoor_lock/config home/frontdoor_lock/state home/frontdoor_lock/set	{"name": "Front door", "unique_id": "frontdoor_lock", "command_topic": "home/frontdoor_lock/set", "state_topic": "home/frontdoor_lock/state", "availability_topic": "home/frontdoor_lock/availability", "payload_lock": "LOCK", "payload_unlock": "UNLOCK", "state_locked": "LOCKED", "state_unlocked": "UNLOCKED", "device": {"identifiers": ["frontdoor_lock"], "name": "Front door lock", "manufacturer": "DF-Lab", "model": "SimLock 1.0", "sw_version": "1.0.0"}} LOCKED
+2026-11-16T00:28:34.278386000Z	172.28.0.31	172.28.0.10	False	home/frontdoor_lock/telemetry	{"ts": "2026-11-16T00:28:34.277+00:00", "state": "LOCKED", "battery": 97, "rssi": -58}
+2026-11-16T00:28:36.706742000Z	172.28.0.10	172.28.0.20	True	homeassistant/lock/frontdoor_lock/config	{"name": "Front door", "unique_id": "frontdoor_lock", "command_topic": "home/frontdoor_lock/set", "state_topic": "home/frontdoor_lock/state", "availability_topic": "home/frontdoor_lock/availability", "payload_lock": "LOCK", "payload_unlock": "UNLOCK", "state_locked": "LOCKED", "state_unlocked": "UNLOCKED", "device": {"identifiers": ["frontdoor_lock"], "name": "Front door lock", "manufacturer": "DF-Lab", "model": "SimLock 1.0", "sw_version": "1.0.0"}}
+2026-11-16T00:28:37.227612000Z	172.28.0.10	172.28.0.20	True	home/frontdoor_lock/availability	online
+2026-11-16T00:28:37.227735000Z	172.28.0.10	172.28.0.20	True	home/frontdoor_lock/state	LOCKED
+2026-11-16T00:28:42.228610000Z	172.28.0.20	172.28.0.10	False	homeassistant/status	online
+2026-11-16T00:29:02.806349000Z	172.28.0.2	172.28.0.10	False	home/frontdoor_lock/set	UNLOCK
+2026-11-16T00:29:02.806513000Z	172.28.0.10	172.28.0.31	False	home/frontdoor_lock/set	UNLOCK
+2026-11-16T00:29:02.808434000Z	172.28.0.31	172.28.0.10	True	home/frontdoor_lock/state	UNLOCKED
+2026-11-16T00:29:02.808675000Z	172.28.0.10	172.28.0.20	False	home/frontdoor_lock/state	UNLOCKED
+2026-11-16T00:29:04.278890000Z	172.28.0.31	172.28.0.10	False	home/frontdoor_lock/telemetry	{"ts": "2026-11-16T00:29:04.278+00:00", "state": "UNLOCKED", "battery": 97, "rssi": -58}
+2026-11-16T00:29:07.868628000Z	172.28.0.2	172.28.0.10	False	home/frontdoor_lock/set	LOCK
+2026-11-16T00:29:07.868849000Z	172.28.0.10	172.28.0.31	False	home/frontdoor_lock/set	LOCK
+2026-11-16T00:29:07.870426000Z	172.28.0.31	172.28.0.10	True	home/frontdoor_lock/state	LOCKED
+2026-11-16T00:29:07.870620000Z	172.28.0.10	172.28.0.20	False	home/frontdoor_lock/state	LOCKED
+2026-11-16T00:29:34.279401000Z	172.28.0.31	172.28.0.10	False	home/frontdoor_lock/telemetry	{"ts": "2026-11-16T00:29:34.278+00:00", "state": "LOCKED", "battery": 97, "rssi": -58}

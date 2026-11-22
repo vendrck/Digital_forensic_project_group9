@@ -1,0 +1,390 @@
+2026-11-16 00:28:26.409 INFO (MainThread) [homeassistant.setup] Setup of domain system_log took 0.09 seconds
+2026-11-16 00:28:26.409 INFO (MainThread) [homeassistant.setup] Setup of domain logger took 0.09 seconds
+2026-11-16 00:28:26.409 INFO (MainThread) [homeassistant.bootstrap] Setting up frontend: {'frontend'}
+2026-11-16 00:28:26.410 INFO (MainThread) [homeassistant.setup] Setting up http
+2026-11-16 00:28:26.411 INFO (MainThread) [homeassistant.setup] Setting up device_automation
+2026-11-16 00:28:26.411 INFO (MainThread) [homeassistant.setup] Setup of domain device_automation took 0.00 seconds
+2026-11-16 00:28:26.430 INFO (MainThread) [homeassistant.setup] Setup of domain http took 0.02 seconds
+2026-11-16 00:28:26.430 INFO (MainThread) [homeassistant.setup] Setting up auth
+2026-11-16 00:28:26.433 INFO (MainThread) [homeassistant.setup] Setup of domain auth took 0.00 seconds
+2026-11-16 00:28:26.433 INFO (MainThread) [homeassistant.setup] Setting up config
+2026-11-16 00:28:26.440 INFO (MainThread) [homeassistant.setup] Setup of domain config took 0.01 seconds
+2026-11-16 00:28:26.440 INFO (MainThread) [homeassistant.setup] Setting up diagnostics
+2026-11-16 00:28:26.442 INFO (MainThread) [homeassistant.setup] Setup of domain diagnostics took 0.00 seconds
+2026-11-16 00:28:26.443 INFO (MainThread) [homeassistant.setup] Setting up file_upload
+2026-11-16 00:28:26.443 INFO (MainThread) [homeassistant.setup] Setup of domain file_upload took 0.00 seconds
+2026-11-16 00:28:26.444 INFO (MainThread) [homeassistant.setup] Setting up image_upload
+2026-11-16 00:28:26.444 INFO (MainThread) [homeassistant.setup] Setting up repairs
+2026-11-16 00:28:26.445 INFO (MainThread) [homeassistant.setup] Setup of domain repairs took 0.00 seconds
+2026-11-16 00:28:26.446 INFO (MainThread) [homeassistant.setup] Setting up websocket_api
+2026-11-16 00:28:26.446 INFO (MainThread) [homeassistant.setup] Setup of domain websocket_api took 0.00 seconds
+2026-11-16 00:28:26.448 INFO (MainThread) [homeassistant.setup] Setting up api
+2026-11-16 00:28:26.451 INFO (MainThread) [homeassistant.setup] Setup of domain api took 0.00 seconds
+2026-11-16 00:28:26.454 INFO (MainThread) [homeassistant.setup] Setup of domain image_upload took 0.01 seconds
+2026-11-16 00:28:26.454 INFO (MainThread) [homeassistant.setup] Setting up search
+2026-11-16 00:28:26.454 INFO (MainThread) [homeassistant.setup] Setup of domain search took 0.00 seconds
+2026-11-16 00:28:26.455 INFO (MainThread) [homeassistant.setup] Setting up person
+2026-11-16 00:28:26.461 INFO (MainThread) [homeassistant.setup] Setup of domain person took 0.01 seconds
+2026-11-16 00:28:26.461 INFO (MainThread) [homeassistant.setup] Setting up onboarding
+2026-11-16 00:28:26.464 INFO (MainThread) [homeassistant.setup] Setup of domain onboarding took 0.00 seconds
+2026-11-16 00:28:26.465 INFO (MainThread) [homeassistant.setup] Setting up lovelace
+2026-11-16 00:28:26.471 INFO (MainThread) [homeassistant.setup] Setup of domain lovelace took 0.01 seconds
+2026-11-16 00:28:26.471 INFO (MainThread) [homeassistant.setup] Setting up frontend
+2026-11-16 00:28:26.482 INFO (MainThread) [homeassistant.setup] Setup of domain frontend took 0.01 seconds
+2026-11-16 00:28:26.483 INFO (MainThread) [homeassistant.bootstrap] Setting up recorder: {'recorder'}
+2026-11-16 00:28:26.484 INFO (MainThread) [homeassistant.setup] Setting up recorder
+2026-11-16 00:28:26.493 INFO (MainThread) [homeassistant.components.http] Now listening on port 8123
+2026-11-16 00:28:26.495 INFO (MainThread) [homeassistant.setup] Setup of domain http took 0.01 seconds
+2026-11-16 00:28:26.660 INFO (MainThread) [homeassistant.setup] Setup of domain recorder took 0.18 seconds
+2026-11-16 00:28:26.660 INFO (MainThread) [homeassistant.bootstrap] Setting up stage 1: {'usb', 'websocket_api', 'http', 'zeroconf', 'bluetooth', 'network', 'cloud', 'auth', 'repairs', 'ssdp', 'api', 'webhook', 'dhcp'}
+2026-11-16 00:28:26.662 INFO (MainThread) [homeassistant.setup] Setting up network
+2026-11-16 00:28:26.665 INFO (MainThread) [homeassistant.setup] Setup of domain network took 0.00 seconds
+2026-11-16 00:28:26.666 INFO (MainThread) [homeassistant.setup] Setting up webhook
+2026-11-16 00:28:26.668 INFO (MainThread) [homeassistant.setup] Setup of domain webhook took 0.00 seconds
+2026-11-16 00:28:26.744 INFO (MainThread) [homeassistant.setup] Setting up usb
+2026-11-16 00:28:26.744 INFO (MainThread) [homeassistant.setup] Setup of domain usb took 0.00 seconds
+2026-11-16 00:28:26.863 INFO (MainThread) [homeassistant.setup] Setting up zeroconf
+2026-11-16 00:28:26.868 INFO (MainThread) [homeassistant.setup] Setup of domain zeroconf took 0.00 seconds
+2026-11-16 00:28:26.876 INFO (MainThread) [homeassistant.components.zeroconf] Starting Zeroconf broadcast
+2026-11-16 00:28:27.629 INFO (MainThread) [homeassistant.setup] Setting up cloud
+2026-11-16 00:28:27.632 INFO (MainThread) [homeassistant.setup] Setting up ffmpeg
+2026-11-16 00:28:27.632 INFO (MainThread) [homeassistant.setup] Setup of domain ffmpeg took 0.00 seconds
+2026-11-16 00:28:27.632 INFO (MainThread) [homeassistant.setup] Setting up tts
+2026-11-16 00:28:27.632 INFO (MainThread) [homeassistant.setup] Setup of domain cloud took 0.00 seconds
+2026-11-16 00:28:27.633 INFO (SyncWorker_0) [homeassistant.components.tts] Create cache dir /config/tts
+2026-11-16 00:28:27.635 INFO (MainThread) [homeassistant.setup] Setup of domain tts took 0.00 seconds
+2026-11-16 00:28:27.758 INFO (MainThread) [homeassistant.setup] Setting up ssdp
+2026-11-16 00:28:27.763 INFO (MainThread) [homeassistant.setup] Setup of domain ssdp took 0.00 seconds
+2026-11-16 00:28:28.241 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new person.person entity: person.investigator
+2026-11-16 00:28:28.250 INFO (SyncWorker_6) [homeassistant.loader] Loaded shopping_list from homeassistant.components.shopping_list
+2026-11-16 00:28:28.250 INFO (SyncWorker_0) [homeassistant.loader] Loaded met from homeassistant.components.met
+2026-11-16 00:28:28.250 INFO (SyncWorker_1) [homeassistant.loader] Loaded google_translate from homeassistant.components.google_translate
+2026-11-16 00:28:28.251 INFO (SyncWorker_5) [homeassistant.loader] Loaded radio_browser from homeassistant.components.radio_browser
+2026-11-16 00:28:28.743 INFO (MainThread) [homeassistant.setup] Setting up dhcp
+2026-11-16 00:28:28.744 INFO (MainThread) [homeassistant.setup] Setup of domain dhcp took 0.00 seconds
+2026-11-16 00:28:28.859 INFO (MainThread) [homeassistant.setup] Setting up bluetooth
+2026-11-16 00:28:28.880 INFO (MainThread) [homeassistant.setup] Setting up analytics
+2026-11-16 00:28:28.880 INFO (MainThread) [homeassistant.setup] Setting up shopping_list
+2026-11-16 00:28:28.882 INFO (MainThread) [homeassistant.setup] Setup of domain analytics took 0.00 seconds
+2026-11-16 00:28:28.882 INFO (MainThread) [homeassistant.setup] Setup of domain shopping_list took 0.00 seconds
+2026-11-16 00:28:28.902 INFO (MainThread) [homeassistant.setup] Setup of domain bluetooth took 0.04 seconds
+2026-11-16 00:28:28.902 INFO (MainThread) [homeassistant.bootstrap] Setting up stage 2: {'image_upload', 'backup', 'file_upload', 'camera', 'input_boolean', 'input_text', 'automation', 'schedule', 'trace', 'energy', 'logbook', 'intent', 'onboarding', 'tag', 'tts', 'counter', 'go2rtc', 'application_credentials', 'search', 'hardware', 'lovelace', 'homeassistant_alerts', 'wake_word', 'history', 'system_health', 'media_source', 'my', 'sun', 'device_automation', 'default_config', 'input_button', 'scene', 'timer', 'assist_pipeline', 'mobile_app', 'input_select', 'input_number', 'blueprint', 'ffmpeg', 'stream', 'stt', 'input_datetime', 'person', 'diagnostics', 'script', 'conversation', 'analytics', 'config', 'zone'}
+2026-11-16 00:28:28.903 INFO (MainThread) [homeassistant.setup] Setting up camera
+2026-11-16 00:28:28.903 INFO (MainThread) [homeassistant.setup] Setting up scene
+2026-11-16 00:28:28.904 INFO (MainThread) [homeassistant.components.scene] Setting up homeassistant.scene
+2026-11-16 00:28:28.904 INFO (MainThread) [homeassistant.setup] Setup of domain scene took 0.00 seconds
+2026-11-16 00:28:28.905 INFO (MainThread) [homeassistant.setup] Setting up stt
+2026-11-16 00:28:28.905 INFO (MainThread) [homeassistant.setup] Setup of domain stt took 0.00 seconds
+2026-11-16 00:28:28.906 INFO (MainThread) [homeassistant.setup] Setting up wake_word
+2026-11-16 00:28:28.906 INFO (MainThread) [homeassistant.setup] Setup of domain wake_word took 0.00 seconds
+2026-11-16 00:28:28.906 INFO (MainThread) [homeassistant.setup] Setting up backup
+2026-11-16 00:28:28.906 INFO (MainThread) [homeassistant.setup] Setting up history
+2026-11-16 00:28:28.907 INFO (MainThread) [homeassistant.setup] Setup of domain history took 0.00 seconds
+2026-11-16 00:28:28.907 INFO (MainThread) [homeassistant.setup] Setting up energy
+2026-11-16 00:28:28.907 INFO (MainThread) [homeassistant.setup] Setting up sensor
+2026-11-16 00:28:28.907 INFO (MainThread) [homeassistant.setup] Setup of domain sensor took 0.00 seconds
+2026-11-16 00:28:28.908 INFO (MainThread) [homeassistant.setup] Setup of domain energy took 0.00 seconds
+2026-11-16 00:28:28.908 INFO (MainThread) [homeassistant.setup] Setting up logbook
+2026-11-16 00:28:28.909 INFO (MainThread) [homeassistant.setup] Setup of domain logbook took 0.00 seconds
+2026-11-16 00:28:28.909 INFO (MainThread) [homeassistant.setup] Setting up media_source
+2026-11-16 00:28:28.910 INFO (MainThread) [homeassistant.setup] Setup of domain media_source took 0.00 seconds
+2026-11-16 00:28:28.910 INFO (MainThread) [homeassistant.setup] Setting up stream
+2026-11-16 00:28:28.910 INFO (MainThread) [homeassistant.setup] Setting up input_button
+2026-11-16 00:28:28.911 INFO (MainThread) [homeassistant.setup] Setting up input_boolean
+2026-11-16 00:28:28.911 INFO (MainThread) [homeassistant.setup] Setting up timer
+2026-11-16 00:28:28.911 INFO (MainThread) [homeassistant.setup] Setting up blueprint
+2026-11-16 00:28:28.912 INFO (MainThread) [homeassistant.setup] Setup of domain blueprint took 0.00 seconds
+2026-11-16 00:28:28.912 INFO (MainThread) [homeassistant.setup] Setting up trace
+2026-11-16 00:28:28.912 INFO (MainThread) [homeassistant.setup] Setup of domain trace took 0.00 seconds
+2026-11-16 00:28:28.912 INFO (MainThread) [homeassistant.setup] Setting up automation
+2026-11-16 00:28:28.914 INFO (MainThread) [homeassistant.setup] Setup of domain automation took 0.00 seconds
+2026-11-16 00:28:28.914 INFO (MainThread) [homeassistant.setup] Setting up input_select
+2026-11-16 00:28:28.914 INFO (MainThread) [homeassistant.setup] Setting up input_number
+2026-11-16 00:28:28.915 INFO (MainThread) [homeassistant.setup] Setting up script
+2026-11-16 00:28:28.916 INFO (MainThread) [homeassistant.setup] Setup of domain script took 0.00 seconds
+2026-11-16 00:28:28.917 INFO (MainThread) [homeassistant.setup] Setting up zone
+2026-11-16 00:28:28.917 INFO (MainThread) [homeassistant.setup] Setting up system_health
+2026-11-16 00:28:28.917 INFO (MainThread) [homeassistant.setup] Setup of domain system_health took 0.00 seconds
+2026-11-16 00:28:28.918 INFO (MainThread) [homeassistant.setup] Setup of domain input_button took 0.01 seconds
+2026-11-16 00:28:28.920 INFO (MainThread) [homeassistant.setup] Setup of domain camera took 0.02 seconds
+2026-11-16 00:28:28.922 INFO (MainThread) [homeassistant.setup] Setup of domain input_boolean took 0.01 seconds
+2026-11-16 00:28:28.923 INFO (MainThread) [homeassistant.setup] Setup of domain backup took 0.02 seconds
+2026-11-16 00:28:28.926 INFO (MainThread) [homeassistant.setup] Setup of domain input_select took 0.01 seconds
+2026-11-16 00:28:28.929 INFO (MainThread) [homeassistant.setup] Setup of domain timer took 0.02 seconds
+2026-11-16 00:28:28.931 INFO (MainThread) [homeassistant.setup] Setup of domain zone took 0.01 seconds
+2026-11-16 00:28:28.933 INFO (MainThread) [homeassistant.setup] Setup of domain input_number took 0.02 seconds
+2026-11-16 00:28:29.113 INFO (MainThread) [homeassistant.setup] Setting up google_translate
+2026-11-16 00:28:29.115 INFO (MainThread) [homeassistant.setup] Setup of domain google_translate took 0.00 seconds
+2026-11-16 00:28:29.230 INFO (MainThread) [homeassistant.setup] Setup of domain stream took 0.32 seconds
+2026-11-16 00:28:29.433 INFO (MainThread) [homeassistant.setup] Setting up radio_browser
+2026-11-16 00:28:29.438 INFO (MainThread) [homeassistant.setup] Setup of domain radio_browser took 0.00 seconds
+2026-11-16 00:28:29.453 INFO (MainThread) [homeassistant.setup] Setting up todo
+2026-11-16 00:28:29.461 INFO (MainThread) [homeassistant.setup] Setup of domain todo took 0.01 seconds
+2026-11-16 00:28:29.462 INFO (MainThread) [homeassistant.components.todo] Setting up shopping_list.todo
+2026-11-16 00:28:29.463 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new todo.shopping_list entity: todo.shopping_list
+2026-11-16 00:28:29.485 INFO (MainThread) [homeassistant.setup] Setting up intent
+2026-11-16 00:28:29.487 INFO (MainThread) [homeassistant.setup] Setup of domain intent took 0.00 seconds
+2026-11-16 00:28:29.487 INFO (MainThread) [homeassistant.setup] Setting up conversation
+2026-11-16 00:28:29.489 INFO (MainThread) [homeassistant.setup] Setup of domain conversation took 0.00 seconds
+2026-11-16 00:28:29.491 INFO (MainThread) [homeassistant.setup] Setting up assist_pipeline
+2026-11-16 00:28:29.497 INFO (MainThread) [homeassistant.setup] Setup of domain assist_pipeline took 0.01 seconds
+2026-11-16 00:28:29.502 INFO (MainThread) [homeassistant.components.sensor] Setting up energy.sensor
+2026-11-16 00:28:29.510 INFO (MainThread) [homeassistant.setup] Setting up homeassistant_alerts
+2026-11-16 00:28:29.511 INFO (MainThread) [homeassistant.setup] Setup of domain homeassistant_alerts took 0.00 seconds
+2026-11-16 00:28:29.520 INFO (MainThread) [homeassistant.setup] Setting up tag
+2026-11-16 00:28:29.522 INFO (MainThread) [homeassistant.setup] Setup of domain tag took 0.00 seconds
+2026-11-16 00:28:29.525 INFO (MainThread) [homeassistant.setup] Setting up my
+2026-11-16 00:28:29.525 INFO (MainThread) [homeassistant.setup] Setup of domain my took 0.00 seconds
+2026-11-16 00:28:29.528 INFO (MainThread) [homeassistant.setup] Setting up sun
+2026-11-16 00:28:29.529 INFO (MainThread) [homeassistant.setup] Setup of domain sun took 0.00 seconds
+2026-11-16 00:28:29.533 INFO (MainThread) [homeassistant.components.sensor] Setting up sun.sensor
+2026-11-16 00:28:29.536 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new sensor.sun entity: sensor.sun_next_dawn
+2026-11-16 00:28:29.537 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new sensor.sun entity: sensor.sun_next_dusk
+2026-11-16 00:28:29.538 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new sensor.sun entity: sensor.sun_next_midnight
+2026-11-16 00:28:29.539 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new sensor.sun entity: sensor.sun_next_noon
+2026-11-16 00:28:29.539 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new sensor.sun entity: sensor.sun_next_rising
+2026-11-16 00:28:29.540 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new sensor.sun entity: sensor.sun_next_setting
+2026-11-16 00:28:29.542 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new sensor.sun entity: sensor.sun_solar_elevation
+2026-11-16 00:28:29.543 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new sensor.sun entity: sensor.sun_solar_azimuth
+2026-11-16 00:28:29.543 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new sensor.sun entity: sensor.sun_solar_rising
+2026-11-16 00:28:29.550 INFO (MainThread) [homeassistant.setup] Setting up input_text
+2026-11-16 00:28:29.554 INFO (MainThread) [homeassistant.setup] Setup of domain input_text took 0.00 seconds
+2026-11-16 00:28:29.563 INFO (MainThread) [homeassistant.setup] Setting up schedule
+2026-11-16 00:28:29.569 INFO (MainThread) [homeassistant.setup] Setup of domain schedule took 0.00 seconds
+2026-11-16 00:28:29.574 INFO (MainThread) [homeassistant.setup] Setting up counter
+2026-11-16 00:28:29.578 INFO (MainThread) [homeassistant.setup] Setup of domain counter took 0.00 seconds
+2026-11-16 00:28:29.583 INFO (MainThread) [homeassistant.setup] Setting up application_credentials
+2026-11-16 00:28:29.586 INFO (MainThread) [homeassistant.setup] Setup of domain application_credentials took 0.00 seconds
+2026-11-16 00:28:29.591 INFO (MainThread) [homeassistant.setup] Setting up input_datetime
+2026-11-16 00:28:29.596 INFO (MainThread) [homeassistant.setup] Setup of domain input_datetime took 0.01 seconds
+2026-11-16 00:28:29.612 INFO (MainThread) [homeassistant.setup] Setting up hardware
+2026-11-16 00:28:29.814 INFO (MainThread) [homeassistant.setup] Setup of domain hardware took 0.20 seconds
+2026-11-16 00:28:29.924 INFO (MainThread) [homeassistant.setup] Setting up go2rtc
+2026-11-16 00:28:29.966 INFO (MainThread) [homeassistant.components.tts] Setting up google_translate.tts
+2026-11-16 00:28:29.966 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new tts.google_translate entity: tts.google_translate_en_com
+2026-11-16 00:28:30.095 INFO (MainThread) [homeassistant.setup] Setting up mobile_app
+2026-11-16 00:28:30.098 INFO (MainThread) [homeassistant.setup] Setting up notify
+2026-11-16 00:28:30.100 INFO (MainThread) [homeassistant.setup] Setup of domain notify took 0.00 seconds
+2026-11-16 00:28:30.101 INFO (MainThread) [homeassistant.setup] Setup of domain mobile_app took 0.01 seconds
+2026-11-16 00:28:30.101 INFO (MainThread) [homeassistant.components.notify] Setting up notify.mobile_app
+2026-11-16 00:28:30.212 INFO (MainThread) [homeassistant.setup] Setup of domain go2rtc took 0.29 seconds
+2026-11-16 00:28:30.213 INFO (MainThread) [homeassistant.setup] Setting up default_config
+2026-11-16 00:28:30.213 INFO (MainThread) [homeassistant.setup] Setup of domain default_config took 0.00 seconds
+2026-11-16 00:28:30.214 INFO (MainThread) [homeassistant.bootstrap] Home Assistant initialized in 4.89s
+2026-11-16 00:28:30.214 INFO (MainThread) [homeassistant.core] Starting Home Assistant
+2026-11-16 00:28:30.491 INFO (SyncWorker_0) [homeassistant.loader] Loaded mqtt from homeassistant.components.mqtt
+2026-11-16 00:28:36.137 INFO (MainThread) [homeassistant.setup] Setting up mqtt
+2026-11-16 00:28:36.169 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: connection opened 28
+2026-11-16 00:28:36.169 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: Starting client misc loop
+2026-11-16 00:28:36.169 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.171 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.174 DEBUG (MainThread) [homeassistant.components.mqtt.client] Connected to MQTT server mosquitto:1883 (0)
+2026-11-16 00:28:36.676 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.676 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 1 to topics with qos: [('homeassistant/alarm_control_panel/+/config', 0)]
+2026-11-16 00:28:36.677 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.678 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.678 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 2 to topics with qos: [('homeassistant/binary_sensor/+/config', 0)]
+2026-11-16 00:28:36.679 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.680 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.680 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 3 to topics with qos: [('homeassistant/button/+/config', 0)]
+2026-11-16 00:28:36.680 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.681 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.681 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 4 to topics with qos: [('homeassistant/camera/+/config', 0)]
+2026-11-16 00:28:36.682 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.683 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.684 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 5 to topics with qos: [('homeassistant/climate/+/config', 0)]
+2026-11-16 00:28:36.684 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.686 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.686 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 6 to topics with qos: [('homeassistant/cover/+/config', 0)]
+2026-11-16 00:28:36.687 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.688 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.688 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 7 to topics with qos: [('homeassistant/device_automation/+/config', 0)]
+2026-11-16 00:28:36.689 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.690 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.690 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 8 to topics with qos: [('homeassistant/device_tracker/+/config', 0)]
+2026-11-16 00:28:36.691 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.692 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.692 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 9 to topics with qos: [('homeassistant/event/+/config', 0)]
+2026-11-16 00:28:36.693 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.693 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.694 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 10 to topics with qos: [('homeassistant/fan/+/config', 0)]
+2026-11-16 00:28:36.694 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.695 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.695 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 11 to topics with qos: [('homeassistant/humidifier/+/config', 0)]
+2026-11-16 00:28:36.696 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.697 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.697 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 12 to topics with qos: [('homeassistant/image/+/config', 0)]
+2026-11-16 00:28:36.698 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.699 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.700 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 13 to topics with qos: [('homeassistant/lawn_mower/+/config', 0)]
+2026-11-16 00:28:36.700 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.701 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.702 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 14 to topics with qos: [('homeassistant/light/+/config', 0)]
+2026-11-16 00:28:36.703 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.704 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.704 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 15 to topics with qos: [('homeassistant/lock/+/config', 0)]
+2026-11-16 00:28:36.705 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.706 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.706 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 16 to topics with qos: [('homeassistant/notify/+/config', 0)]
+2026-11-16 00:28:36.707 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.708 DEBUG (MainThread) [homeassistant.components.mqtt.client] Received retained message on homeassistant/lock/frontdoor_lock/config (qos=0): b'{"name": "Front door", "unique_id": "frontdoor_lock", "command_topic": "home/frontdoor_lock/set", "state_topic": "home/frontdoor_lock/state", "availability_topic": "home/frontdoor_lock/availability", "payload_lock": "LOCK", "payload_unlock": "UNLOCK", "state_locked": "LOCKED", "state_unlocked": "UNLOCKED", "device": {"identifiers": ["frontdoor_lock"], "name": "Front door lock", "manufacturer": "DF-Lab", "model": "SimLock 1.0", "sw_version": "1.0.0"}}'
+2026-11-16 00:28:36.708 DEBUG (MainThread) [homeassistant.components.mqtt.discovery] Process component discovery payload {'unique_id': 'frontdoor_lock', 'command_topic': 'home/frontdoor_lock/set', 'state_topic': 'home/frontdoor_lock/state', 'availability_topic': 'home/frontdoor_lock/availability', 'payload_lock': 'LOCK', 'payload_unlock': 'UNLOCK', 'state_locked': 'LOCKED', 'state_unlocked': 'UNLOCKED', 'device': {'identifiers': ['frontdoor_lock'], 'manufacturer': 'DF-Lab', 'model': 'SimLock 1.0', 'sw_version': '1.0.0', 'name': 'Front door lock'}, 'name': 'Front door'}
+2026-11-16 00:28:36.721 INFO (MainThread) [homeassistant.setup] Setting up lock
+2026-11-16 00:28:36.722 INFO (MainThread) [homeassistant.components.lock] Setting up mqtt.lock
+2026-11-16 00:28:36.723 INFO (MainThread) [homeassistant.components.mqtt.discovery] Found new component: lock frontdoor_lock
+2026-11-16 00:28:36.725 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new lock.mqtt entity: lock.front_door_lock_front_door
+2026-11-16 00:28:36.726 DEBUG (MainThread) [homeassistant.components.mqtt.discovery] Pending discovery for ('lock', 'frontdoor_lock'): deque([])
+2026-11-16 00:28:36.748 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.748 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 17 to topics with qos: [('homeassistant/number/+/config', 0)]
+2026-11-16 00:28:36.749 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.750 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.751 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 18 to topics with qos: [('homeassistant/scene/+/config', 0)]
+2026-11-16 00:28:36.751 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.753 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.753 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 19 to topics with qos: [('homeassistant/siren/+/config', 0)]
+2026-11-16 00:28:36.754 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.754 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.754 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 20 to topics with qos: [('homeassistant/select/+/config', 0)]
+2026-11-16 00:28:36.755 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.756 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.756 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 21 to topics with qos: [('homeassistant/sensor/+/config', 0)]
+2026-11-16 00:28:36.757 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.758 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.758 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 22 to topics with qos: [('homeassistant/switch/+/config', 0)]
+2026-11-16 00:28:36.759 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.761 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.761 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 23 to topics with qos: [('homeassistant/tag/+/config', 0)]
+2026-11-16 00:28:36.762 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.763 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.763 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 24 to topics with qos: [('homeassistant/text/+/config', 0)]
+2026-11-16 00:28:36.765 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.765 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.766 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 25 to topics with qos: [('homeassistant/update/+/config', 0)]
+2026-11-16 00:28:36.766 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.768 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.768 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 26 to topics with qos: [('homeassistant/vacuum/+/config', 0)]
+2026-11-16 00:28:36.770 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.771 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.771 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 27 to topics with qos: [('homeassistant/valve/+/config', 0)]
+2026-11-16 00:28:36.772 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.773 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.773 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 28 to topics with qos: [('homeassistant/water_heater/+/config', 0)]
+2026-11-16 00:28:36.774 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.774 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.774 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 29 to topics with qos: [('homeassistant/alarm_control_panel/+/+/config', 0)]
+2026-11-16 00:28:36.775 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.776 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.776 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 30 to topics with qos: [('homeassistant/binary_sensor/+/+/config', 0)]
+2026-11-16 00:28:36.776 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.778 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.778 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 31 to topics with qos: [('homeassistant/button/+/+/config', 0)]
+2026-11-16 00:28:36.779 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.781 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.781 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 32 to topics with qos: [('homeassistant/camera/+/+/config', 0)]
+2026-11-16 00:28:36.781 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.783 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.783 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 33 to topics with qos: [('homeassistant/climate/+/+/config', 0)]
+2026-11-16 00:28:36.784 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.784 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.784 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 34 to topics with qos: [('homeassistant/cover/+/+/config', 0)]
+2026-11-16 00:28:36.785 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.786 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.786 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 35 to topics with qos: [('homeassistant/device_automation/+/+/config', 0)]
+2026-11-16 00:28:36.787 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.788 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.788 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 36 to topics with qos: [('homeassistant/device_tracker/+/+/config', 0)]
+2026-11-16 00:28:36.789 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.789 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.789 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 37 to topics with qos: [('homeassistant/event/+/+/config', 0)]
+2026-11-16 00:28:36.790 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.790 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.790 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 38 to topics with qos: [('homeassistant/fan/+/+/config', 0)]
+2026-11-16 00:28:36.791 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.791 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.792 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 39 to topics with qos: [('homeassistant/humidifier/+/+/config', 0)]
+2026-11-16 00:28:36.792 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.793 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.794 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 40 to topics with qos: [('homeassistant/image/+/+/config', 0)]
+2026-11-16 00:28:36.794 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.795 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.795 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 41 to topics with qos: [('homeassistant/lawn_mower/+/+/config', 0)]
+2026-11-16 00:28:36.796 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.797 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.797 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 42 to topics with qos: [('homeassistant/light/+/+/config', 0)]
+2026-11-16 00:28:36.797 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.798 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.798 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 43 to topics with qos: [('homeassistant/lock/+/+/config', 0)]
+2026-11-16 00:28:36.799 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.799 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.799 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 44 to topics with qos: [('homeassistant/notify/+/+/config', 0)]
+2026-11-16 00:28:36.800 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.801 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.801 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 45 to topics with qos: [('homeassistant/number/+/+/config', 0)]
+2026-11-16 00:28:36.802 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.802 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.802 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 46 to topics with qos: [('homeassistant/scene/+/+/config', 0)]
+2026-11-16 00:28:36.803 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.804 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.805 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 47 to topics with qos: [('homeassistant/siren/+/+/config', 0)]
+2026-11-16 00:28:36.805 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.806 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.807 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 48 to topics with qos: [('homeassistant/select/+/+/config', 0)]
+2026-11-16 00:28:36.807 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.808 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.808 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 49 to topics with qos: [('homeassistant/sensor/+/+/config', 0)]
+2026-11-16 00:28:36.809 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.810 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.811 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 50 to topics with qos: [('homeassistant/switch/+/+/config', 0)]
+2026-11-16 00:28:36.811 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.813 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.813 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 51 to topics with qos: [('homeassistant/tag/+/+/config', 0)]
+2026-11-16 00:28:36.814 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.815 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.815 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 52 to topics with qos: [('homeassistant/text/+/+/config', 0)]
+2026-11-16 00:28:36.816 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.817 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.817 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 53 to topics with qos: [('homeassistant/update/+/+/config', 0)]
+2026-11-16 00:28:36.818 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.818 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.819 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 54 to topics with qos: [('homeassistant/vacuum/+/+/config', 0)]
+2026-11-16 00:28:36.819 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.820 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.820 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 55 to topics with qos: [('homeassistant/valve/+/+/config', 0)]
+2026-11-16 00:28:36.821 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.821 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.821 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 56 to topics with qos: [('homeassistant/water_heater/+/+/config', 0)]
+2026-11-16 00:28:36.822 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.823 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.823 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 57 to topics with qos: [('homeassistant/device/+/config', 0)]
+2026-11-16 00:28:36.824 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.824 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.824 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 58 to topics with qos: [('homeassistant/device/+/+/config', 0)]
+2026-11-16 00:28:36.825 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.826 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.826 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 59 to topics with qos: [('drop_connect/discovery/#', 0)]
+2026-11-16 00:28:36.827 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.827 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.827 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 60 to topics with qos: [('dsmr/#', 0)]
+2026-11-16 00:28:36.828 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.829 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.829 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 61 to topics with qos: [('esphome/discover/#', 0)]
+2026-11-16 00:28:36.830 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.831 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.831 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 62 to topics with qos: [('fully/deviceInfo/+', 0)]
+2026-11-16 00:28:36.832 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:36.832 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:36.832 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 63 to topics with qos: [('tasmota/discovery/#', 0)]
+2026-11-16 00:28:36.833 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:37.226 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:37.226 DEBUG (MainThread) [homeassistant.components.mqtt.client] Subscribing with mid: 64 to topics with qos: [('home/frontdoor_lock/availability', 0), ('home/frontdoor_lock/state', 0)]
+2026-11-16 00:28:37.227 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:37.228 DEBUG (MainThread) [homeassistant.components.mqtt.client] Received retained message on home/frontdoor_lock/availability (qos=0): b'online'
+2026-11-16 00:28:37.230 DEBUG (MainThread) [homeassistant.components.mqtt.client] Received retained message on home/frontdoor_lock/state (qos=0): b'LOCKED'
+2026-11-16 00:28:42.227 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:28:42.228 DEBUG (MainThread) [homeassistant.components.mqtt.client] Transmitting message on homeassistant/status: 'online', mid: 65, qos: 0
+2026-11-16 00:28:42.229 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28
+2026-11-16 00:28:42.229 INFO (MainThread) [homeassistant.components.mqtt.client] MQTT client initialized, birth message sent
+2026-11-16 00:29:02.809 DEBUG (MainThread) [homeassistant.components.mqtt.client] Received message on home/frontdoor_lock/state (qos=0): b'UNLOCKED'
+2026-11-16 00:29:07.871 DEBUG (MainThread) [homeassistant.components.mqtt.client] Received message on home/frontdoor_lock/state (qos=0): b'LOCKED'
+2026-11-16 00:29:36.239 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: register write 28
+2026-11-16 00:29:36.240 DEBUG (MainThread) [homeassistant.components.mqtt.client] mosquitto: unregister write 28

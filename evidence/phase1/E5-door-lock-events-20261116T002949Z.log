@@ -1,0 +1,4 @@
+{"ts": "2026-11-16T00:28:04.273+00:00", "device": "frontdoor_lock", "event": "boot", "state": "LOCKED"}
+{"ts": "2026-11-16T00:28:04.279+00:00", "device": "frontdoor_lock", "event": "mqtt_connected", "broker": "mosquitto"}
+{"ts": "2026-11-16T00:29:02.806+00:00", "device": "frontdoor_lock", "event": "command_received", "topic": "home/frontdoor_lock/set", "command": "UNLOCK", "new_state": "UNLOCKED"}
+{"ts": "2026-11-16T00:29:07.869+00:00", "device": "frontdoor_lock", "event": "command_received", "topic": "home/frontdoor_lock/set", "command": "LOCK", "new_state": "LOCKED"}

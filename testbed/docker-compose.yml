@@ -1,0 +1,68 @@
+# Phase 1 smart-home testbed: broker + hub + one simulated device + packet capture.
+# All containers sit on an isolated bridge network with no published ports except
+# Home Assistant's web UI, which is bound to localhost only.
+name: iot-forensics
+
+networks:
+  iotnet:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.28.0.0/24
+
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2.0.20
+    container_name: mosquitto
+    restart: unless-stopped
+    networks:
+      iotnet:
+        ipv4_address: 172.28.0.10
+    volumes:
+      - ./mosquitto/config:/mosquitto/config:Z
+      - ./mosquitto/data:/mosquitto/data:Z
+      - ./mosquitto/log:/mosquitto/log:Z
+
+  # Packet capture shares the broker's network namespace, so it sees every
+  # MQTT session to and from the broker (the gateway container replaces this in Phase 2).
+  capture:
+    build: ./capture
+    container_name: capture
+    network_mode: "service:mosquitto"
+    depends_on: [mosquitto]
+    cap_add: [NET_ADMIN, NET_RAW]
+    volumes:
+      - ../evidence/pcap:/pcap:Z
+    command: ["-i", "eth0", "-s", "0", "-U", "-w", "/pcap/broker-%Y%m%d-%H%M%S.pcap", "-G", "3600"]
+
+  homeassistant:
+    image: ghcr.io/home-assistant/home-assistant:2025.1.4
+    container_name: homeassistant
+    restart: unless-stopped
+    networks:
+      iotnet:
+        ipv4_address: 172.28.0.20
+    ports:
+      - "127.0.0.1:8123:8123"
+    environment:
+      - TZ=${TZ:-UTC}
+    volumes:
+      - ./homeassistant/config:/config:Z
+    depends_on: [mosquitto]
+
+  door-lock:
+    build: ./devices/door_lock
+    container_name: door-lock
+    restart: unless-stopped
+    networks:
+      iotnet:
+        ipv4_address: 172.28.0.31
+    environment:
+      - MQTT_HOST=mosquitto
+      - MQTT_USER=${LOCK_MQTT_USER}
+      - MQTT_PASS=${LOCK_MQTT_PASS}
+      - DEVICE_ID=frontdoor_lock
+      - TZ=${TZ:-UTC}
+    volumes:
+      - ./devices/door_lock/state:/state:Z
+    depends_on: [mosquitto]

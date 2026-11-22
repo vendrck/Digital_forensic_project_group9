@@ -1,0 +1,9 @@
+testbed/.env
+testbed/mosquitto/config/passwd
+testbed/mosquitto/data/
+testbed/mosquitto/log/
+testbed/homeassistant/config/*
+!testbed/homeassistant/config/configuration.yaml
+testbed/devices/*/state/
+evidence/pcap/
+__pycache__/

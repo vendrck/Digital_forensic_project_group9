@@ -1,0 +1,19 @@
+# Home Assistant hub for the IoT forensics lab.
+default_config:
+
+# Keep 30 days of state history in home-assistant_v2.db (hub-zone evidence).
+recorder:
+  purge_keep_days: 30
+  commit_interval: 1
+
+logger:
+  default: info
+  logs:
+    homeassistant.components.mqtt: debug
+    homeassistant.components.auth: debug
+    homeassistant.components.http.ban: debug
+
+http:
+  # Logs failed logins and bans source IPs (evidence for the auth log).
+  ip_ban_enabled: true
+  login_attempts_threshold: 5
