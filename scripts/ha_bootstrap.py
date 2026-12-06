@@ -48,6 +48,10 @@ def wait_for(url):
         try:
             request("GET", f"{url}/api/onboarding")
             return
+        except urllib.error.HTTPError:
+            # Any HTTP status (e.g. 404 on an already-onboarded instance) means the
+            # server is up and answering; only a connection error means "not yet".
+            return
         except (urllib.error.URLError, ConnectionError):
             time.sleep(2)
     sys.exit("Home Assistant did not come up in time")

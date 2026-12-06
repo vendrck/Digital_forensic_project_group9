@@ -1,0 +1,6 @@
+# Inspect offline testbed traffic and emit Suricata alerts for SYN bursts and MQTT CONNECT.
+# The portable SYN threshold counts packets per source across ports and hosts.
+# Retransmitted SYNs count toward the threshold. The alert alone cannot identify nmap.
+alert tcp 172.28.0.0/24 any -> 172.28.0.0/24 any (msg:"IOT Possible TCP SYN scan"; flow:stateless; flags:S; threshold:type both, track by_src, count 20, seconds 10; sid:1000001; rev:1;)
+# MQTT keyword reference: https://docs.suricata.io/en/suricata-8.0.8/rules/mqtt-keywords.html
+alert mqtt 172.28.0.0/24 any -> 172.28.0.10 1883 (msg:"IOT MQTT CONNECT to broker"; flow:to_server; mqtt.type:CONNECT; sid:1000002; rev:1;)
