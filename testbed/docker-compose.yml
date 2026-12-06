@@ -1,11 +1,16 @@
-# Phase 1 smart-home testbed: broker + hub + one simulated device + packet capture.
-# All containers sit on an isolated bridge network with no published ports except
-# Home Assistant's web UI, which is bound to localhost only.
+# Phase 2 smart-home testbed: broker + hub + five simulated devices + attacker + fabric capture.
+# All containers sit on an isolated bridge network. The only published port is Home Assistant's
+# web UI, bound to localhost. The broker is deliberately insecure (plain MQTT, weak passwords):
+# that is the attack surface for the staged incident. Never expose port 1883 or bridge this to a
+# real network.
 name: iot-forensics
 
 networks:
   iotnet:
     driver: bridge
+    driver_opts:
+      # Fixed bridge interface name so the capture container can sniff the whole fabric.
+      com.docker.network.bridge.name: iot0
     ipam:
       config:
         - subnet: 172.28.0.0/24
@@ -23,17 +28,20 @@ services:
       - ./mosquitto/data:/mosquitto/data:Z
       - ./mosquitto/log:/mosquitto/log:Z
 
-  # Packet capture shares the broker's network namespace, so it sees every
-  # MQTT session to and from the broker (the gateway container replaces this in Phase 2).
+  # Fabric capture: runs in the host network namespace and sniffs the bridge interface iot0,
+  # so it sees ALL inter-container traffic (every MQTT session AND the attacker's nmap scan),
+  # not just traffic to the broker. This is the Phase 2 "gateway span" replacing the Phase 1
+  # broker-namespace capture. Rolls a new file hourly.
   capture:
     build: ./capture
     container_name: capture
-    network_mode: "service:mosquitto"
-    depends_on: [mosquitto]
+    network_mode: host
     cap_add: [NET_ADMIN, NET_RAW]
+    restart: unless-stopped
     volumes:
       - ../evidence/pcap:/pcap:Z
-    command: ["-i", "eth0", "-s", "0", "-U", "-w", "/pcap/broker-%Y%m%d-%H%M%S.pcap", "-G", "3600"]
+    command: ["-i", "iot0", "-s", "0", "-U", "-w", "/pcap/fabric-%Y%m%d-%H%M%S.pcap", "-G", "3600"]
+    depends_on: [mosquitto]
 
   homeassistant:
     image: ghcr.io/home-assistant/home-assistant:2025.1.4
@@ -65,4 +73,87 @@ services:
       - TZ=${TZ:-UTC}
     volumes:
       - ./devices/door_lock/state:/state:Z
+    depends_on: [mosquitto]
+
+  motion:
+    build: ./devices/motion
+    container_name: motion
+    restart: unless-stopped
+    networks:
+      iotnet:
+        ipv4_address: 172.28.0.32
+    environment:
+      - MQTT_HOST=mosquitto
+      - MQTT_USER=${DEV_MQTT_USER}
+      - MQTT_PASS=${DEV_MQTT_PASS}
+      - DEVICE_ID=motion_hall
+      - TZ=${TZ:-UTC}
+    volumes:
+      - ./devices/motion/state:/state:Z
+    depends_on: [mosquitto]
+
+  camera:
+    build: ./devices/camera
+    container_name: camera
+    restart: unless-stopped
+    networks:
+      iotnet:
+        ipv4_address: 172.28.0.33
+    environment:
+      - MQTT_HOST=mosquitto
+      - MQTT_USER=${DEV_MQTT_USER}
+      - MQTT_PASS=${DEV_MQTT_PASS}
+      - DEVICE_ID=cam_frontdoor
+      - TZ=${TZ:-UTC}
+    volumes:
+      - ./devices/camera/state:/state:Z
+    depends_on: [mosquitto]
+
+  plug:
+    build: ./devices/plug
+    container_name: plug
+    restart: unless-stopped
+    networks:
+      iotnet:
+        ipv4_address: 172.28.0.34
+    environment:
+      - MQTT_HOST=mosquitto
+      - MQTT_USER=${DEV_MQTT_USER}
+      - MQTT_PASS=${DEV_MQTT_PASS}
+      - DEVICE_ID=plug_livingroom
+      - TZ=${TZ:-UTC}
+    volumes:
+      - ./devices/plug/state:/state:Z
+    depends_on: [mosquitto]
+
+  thermostat:
+    build: ./devices/thermostat
+    container_name: thermostat
+    restart: unless-stopped
+    networks:
+      iotnet:
+        ipv4_address: 172.28.0.35
+    environment:
+      - MQTT_HOST=mosquitto
+      - MQTT_USER=${DEV_MQTT_USER}
+      - MQTT_PASS=${DEV_MQTT_PASS}
+      - DEVICE_ID=thermostat_main
+      - TZ=${TZ:-UTC}
+    volumes:
+      - ./devices/thermostat/state:/state:Z
+    depends_on: [mosquitto]
+
+  # Attacker toolbox. Idle (sleep infinity) until scripts/incident.sh drives it. It holds the
+  # offensive tools (nmap, mosquitto-clients, tcpdump, python3) but no baked-in attack logic.
+  attacker:
+    build: ./attacker
+    container_name: attacker
+    networks:
+      iotnet:
+        ipv4_address: 172.28.0.66
+    cap_add: [NET_ADMIN, NET_RAW]
+    environment:
+      - TZ=${TZ:-UTC}
+    volumes:
+      - ./attacker/loot:/loot:Z
     depends_on: [mosquitto]
