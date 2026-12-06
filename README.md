@@ -1,4 +1,4 @@
-# IoT Forensics — Smart Home Case Study
+# IoT Forensics: Smart Home Case Study
 
 Network Forensics course project (HUST IT4450E). A small smart home is built in Docker,
 a burglary-style intrusion is staged in it, and the incident is then investigated across
@@ -31,7 +31,7 @@ cd testbed
 cp .env.example .env          # then edit it (see the variables below)
 ```
 
-`testbed/.env` must define (weak passwords are deliberate — they are the attack surface):
+`testbed/.env` must define (weak passwords are deliberate; they are the attack surface):
 
 ```
 TZ=Asia/Ho_Chi_Minh
@@ -58,12 +58,12 @@ python3 ../scripts/ha_bootstrap.py   # first run: onboards HA, adds the MQTT int
 
 Everything sits on the isolated `172.28.0.0/24` bridge (`iot0`); only Home Assistant's UI
 is published, on `127.0.0.1:8123`. The fabric capture runs in the host network namespace
-and sniffs `iot0`, so it sees every inter-container flow — all MQTT **and** the attacker's
+and sniffs `iot0`, so it sees every inter-container flow, all MQTT **and** the attacker's
 scan.
 
 | Host | IP | Role |
 |---|---|---|
-| mosquitto | .10 | MQTT broker (plain 1883, weak auth — insecure on purpose) |
+| mosquitto | .10 | MQTT broker (plain 1883, weak auth, insecure on purpose) |
 | homeassistant | .20 | hub: recorder DB, logs, auth |
 | door-lock | .31 | lock (own account) |
 | motion / camera / plug / thermostat | .32–.35 | devices (shared `sensors` account) |
@@ -78,7 +78,7 @@ Staged by `scripts/incident.py` and recorded in a sealed `evidence/case/ground-t
 
 | Event | Actor | Action |
 |---|---|---|
-| G0 | owner | unlock via the HA UI/API (authenticated — the control event) |
+| G0 | owner | unlock via the HA UI/API (authenticated; the control event) |
 | G1 | attacker | nmap SYN scan of the subnet |
 | G2 | attacker | brute-force the broker (bad credentials refused, then a good one) |
 | G3/G4 | attacker | disable the motion sensor and the camera |
