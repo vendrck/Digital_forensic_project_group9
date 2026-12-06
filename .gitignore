@@ -5,5 +5,11 @@ testbed/mosquitto/log/
 testbed/homeassistant/config/*
 !testbed/homeassistant/config/configuration.yaml
 testbed/devices/*/state/
+testbed/attacker/loot/
 evidence/pcap/
+evidence/case/
+work/
+analysis-out/
+TRASH/
+TRASH-FILES.md
 __pycache__/
