@@ -13,3 +13,4 @@ analysis-out/
 TRASH/
 TRASH-FILES.md
 __pycache__/
+.claude/
