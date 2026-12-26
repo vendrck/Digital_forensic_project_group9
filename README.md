@@ -21,8 +21,10 @@ reconstructs the incident blind, scores the reconstruction against the sealed gr
 truth, and writes `analysis-out/report.html`. Suricata and Zeek run as Docker images, so
 no host install is needed. `scripts/demo.sh --no-reset` reuses a running lab.
 
-A representative run scores **precision 100%, recall ~86–100%** (recall 100% when the
-Suricata scan alert is present) and **owner-vs-attacker attribution 100%**.
+A full run scores **precision, recall and F1 of 1.00** and **owner-vs-attacker
+attribution 7/7**, the result reported in Chapter 6. The scan event (G1) is reconstructed
+only from Suricata's SYN-scan alerts, so if the Suricata step is skipped (for example, the
+image cannot be pulled) recall drops to 6/7 (about 0.86) while precision stays 1.00.
 
 ## Setup
 
@@ -133,6 +135,13 @@ The frozen, hashed Phase 1 evidence is under `evidence/phase1/` with its own
   surface for the staged incident. Never publish port 1883 or bridge this to a real network.
 - Real credentials live only in `testbed/.env`, which is git-ignored. Code reads them from
   the environment; nothing is hardcoded.
+- The evidence package is not safe to publish as-is: Home Assistant onboarding
+  (`POST /api/onboarding/users`) crosses the `iot0` bridge, so the capture (E1) holds
+  `HA_OWNER_PASS` in cleartext. Use a throwaway owner password for any run whose package
+  you intend to share; redacting afterwards would break the sealed hashes.
+- On SELinux hosts (e.g. Fedora), `scripts/demo.sh` runs its helper containers with
+  `--security-opt label=disable` so they can read the bind-mounted repo; the compose
+  services relabel their own volumes with `:Z`.
 - Pcaps and some logs are written by containers as root; analyse the sealed working copies
   (`scripts/ledger.py checkout`), never the live capture.
 
