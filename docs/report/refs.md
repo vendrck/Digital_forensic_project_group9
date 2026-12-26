@@ -20,9 +20,9 @@
 
 [10] V. R. Kebande and I. Ray, "A Generic Digital Forensic Investigation Framework for Internet of Things (IoT)," in *Proc. 2016 IEEE 4th Int. Conf. Future Internet of Things and Cloud (FiCloud)*, 2016, pp. 356–362, doi: 10.1109/FiCloud.2016.57.
 
-[11] C. Meffert, D. Clark, I. Baggili, and F. Breitinger, "Forensic State Acquisition from Internet of Things (FSAIoT): A general framework and practical approach for IoT forensics through IoT device state acquisition," in *Proc. 12th Int. Conf. Availability, Reliability and Security (ARES)*, 2017, art. 56, doi: 10.1145/3098954.3104053.
+[11] C. Meffert, D. Clark, I. Baggili, and F. Breitinger, "Forensic State Acquisition from Internet of Things (FSAIoT): A general framework and practical approach for IoT forensics through IoT device state acquisition," in *Proc. 12th Int. Conf. Availability, Reliability and Security (ARES)*, 2017, pp. 1–11, doi: 10.1145/3098954.3104053.
 
-[12] T. Zia, P. Liu, and W. Han, "Application-Specific Digital Forensics Investigative Model in Internet of Things (IoT)," in *Proc. 12th Int. Conf. Availability, Reliability and Security (ARES)*, 2017, art. 55, doi: 10.1145/3098954.3104052.
+[12] T. Zia, P. Liu, and W. Han, "Application-Specific Digital Forensics Investigative Model in Internet of Things (IoT)," in *Proc. 12th Int. Conf. Availability, Reliability and Security (ARES)*, 2017, art. 55, pp. 1–7, doi: 10.1145/3098954.3104052.
 
 [13] E. Al-Masri, Y. Bai, and J. Li, "A Fog-Based Digital Forensics Investigation Framework for IoT Systems," in *Proc. 2018 IEEE Int. Conf. Smart Cloud (SmartCloud)*, 2018, pp. 196–201, doi: 10.1109/SmartCloud.2018.00040.
 
@@ -34,7 +34,7 @@
 
 [17] H. Chung, J. Park, and S. Lee, "Digital forensic approaches for Amazon Alexa ecosystem," *Digital Investigation*, vol. 22, Suppl., pp. S15–S25, 2017, doi: 10.1016/j.diin.2017.06.010.
 
-[18] G. Dorai, S. Houshmand, and I. Baggili, "I Know What You Did Last Summer: Your Smart Home Internet of Things and Your iPhone Forensically Ratting You Out," in *Proc. 13th Int. Conf. Availability, Reliability and Security (ARES)*, 2018, art. 49, doi: 10.1145/3230833.3232814.
+[18] G. Dorai, S. Houshmand, and I. Baggili, "I Know What You Did Last Summer: Your Smart Home Internet of Things and Your iPhone Forensically Ratting You Out," in *Proc. 13th Int. Conf. Availability, Reliability and Security (ARES)*, 2018, pp. 1–10, doi: 10.1145/3230833.3232814.
 
 [19] S. Li, K.-K. R. Choo, Q. Sun, W. J. Buchanan, and J. Cao, "IoT Forensics: Amazon Echo as a Use Case," *IEEE Internet of Things Journal*, vol. 6, no. 4, pp. 6487–6497, 2019, doi: 10.1109/JIOT.2019.2906946.
 

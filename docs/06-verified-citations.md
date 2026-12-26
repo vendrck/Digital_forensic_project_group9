@@ -67,9 +67,9 @@ Legend: **VERIFIED** = as written (details added); **CORRECTED** = a field was w
 
 [10] V. R. Kebande and I. Ray, "A Generic Digital Forensic Investigation Framework for Internet of Things (IoT)," in *Proc. 2016 IEEE 4th Int. Conf. Future Internet of Things and Cloud (FiCloud)*, 2016, pp. 356–362, doi: 10.1109/FiCloud.2016.57.
 
-[11] C. Meffert, D. Clark, I. Baggili, and F. Breitinger, "Forensic State Acquisition from Internet of Things (FSAIoT): A general framework and practical approach for IoT forensics through IoT device state acquisition," in *Proc. 12th Int. Conf. Availability, Reliability and Security (ARES)*, 2017, art. 56, doi: 10.1145/3098954.3104053.
+[11] C. Meffert, D. Clark, I. Baggili, and F. Breitinger, "Forensic State Acquisition from Internet of Things (FSAIoT): A general framework and practical approach for IoT forensics through IoT device state acquisition," in *Proc. 12th Int. Conf. Availability, Reliability and Security (ARES)*, 2017, pp. 1–11, doi: 10.1145/3098954.3104053.
 
-[12] T. Zia, P. Liu, and W. Han, "Application-Specific Digital Forensics Investigative Model in Internet of Things (IoT)," in *Proc. 12th Int. Conf. Availability, Reliability and Security (ARES)*, 2017, art. 55, doi: 10.1145/3098954.3104052.
+[12] T. Zia, P. Liu, and W. Han, "Application-Specific Digital Forensics Investigative Model in Internet of Things (IoT)," in *Proc. 12th Int. Conf. Availability, Reliability and Security (ARES)*, 2017, art. 55, pp. 1–7, doi: 10.1145/3098954.3104052.
 
 [13] E. Al-Masri, Y. Bai, and J. Li, "A Fog-Based Digital Forensics Investigation Framework for IoT Systems," in *Proc. 2018 IEEE Int. Conf. Smart Cloud (SmartCloud)*, 2018, pp. 196–201, doi: 10.1109/SmartCloud.2018.00040.
 
@@ -83,7 +83,7 @@ Legend: **VERIFIED** = as written (details added); **CORRECTED** = a field was w
 
 [17] H. Chung, J. Park, and S. Lee, "Digital forensic approaches for Amazon Alexa ecosystem," *Digital Investigation*, vol. 22, Suppl., pp. S15–S25, 2017, doi: 10.1016/j.diin.2017.06.010.
 
-[18] G. Dorai, S. Houshmand, and I. Baggili, "I Know What You Did Last Summer: Your Smart Home Internet of Things and Your iPhone Forensically Ratting You Out," in *Proc. 13th Int. Conf. Availability, Reliability and Security (ARES)*, 2018, art. 49, doi: 10.1145/3230833.3232814.
+[18] G. Dorai, S. Houshmand, and I. Baggili, "I Know What You Did Last Summer: Your Smart Home Internet of Things and Your iPhone Forensically Ratting You Out," in *Proc. 13th Int. Conf. Availability, Reliability and Security (ARES)*, 2018, pp. 1–10, doi: 10.1145/3230833.3232814.
 
 [19] S. Li, K.-K. R. Choo, Q. Sun, W. J. Buchanan, and J. Cao, "IoT Forensics: Amazon Echo as a Use Case," *IEEE Internet of Things Journal*, vol. 6, no. 4, pp. 6487–6497, 2019, doi: 10.1109/JIOT.2019.2906946.
 
@@ -145,8 +145,8 @@ All six are real, published, and carry a confirmed DOI. They cover the four requ
 
 - **DFRWS18** — Dated "2017–2018" in the reading list. The IoT Forensic Challenge was the **2018–2019** DFRWS challenge (submission deadline 20 Mar 2019). Also note it is a community challenge/dataset, not a formal publication, so there is no DOI — cite the GitHub repository.
 
-- **Oriwoh13 pages** — The DOI, authors, title, and venue (CollaborateCom 2013) are confirmed. The page range *608–615* is the range commonly cited in secondary reference lists but was **not** confirmed on the primary publisher record in this pass; verify on IEEE Xplore / EUDL before final submission if exact pages matter.
+- **Oriwoh13 pages** — RESOLVED 2026-12-26: the IEEE Xplore record for the CollaborateCom 2013 paper lists pp. 608–615, so the range stands. (ICST/EUDL labels the same paper under the co-located C-IoT workshop; the IEEE venue name is kept.)
 
-- **Meffert17 / Zia17 / Dorai18 article numbers** — These ACM/ARES proceedings use article numbers rather than page ranges. The DOIs are confirmed; the "art. NN" numbers shown are the ACM article sequence and should be double-checked against the ACM DL page if your IEEE style requires explicit pages.
+- **Meffert17 / Zia17 / Dorai18 article numbers** — RESOLVED 2026-12-26. Zia17: Art. No. 55, pp. 1–7, confirmed in two bibliographic listings. Meffert17 and Dorai18: no source confirmed the previously shown article numbers (56, 49), and ACM DL/DBLP refuse scripted access, so the unconfirmed numbers were dropped and replaced with the page ranges the Crossref record gives (pp. 1–11 and pp. 1–10). Add the article numbers back only after reading them off the ACM DL page.
 
 - **General** — No DOIs or page numbers in this document were invented. Where a field could not be confirmed from a real record it is flagged above rather than filled in.

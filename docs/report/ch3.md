@@ -1,6 +1,6 @@
 ## 3 Current Forensic Challenges
 
-The surveys agree that IoT investigations are hindered less by any single obstacle than by the accumulation of obstacles across the device, network and cloud zones [1], [3], [4]. This chapter groups them into four areas, which the case study in chapter 6 later checks against observed behaviour.
+The surveys agree that IoT investigations are hindered less by any single obstacle than by the accumulation of obstacles across the device, network and cloud zones [1], [3], [4]. This chapter groups them into four areas, which the case study in Chapter 6 later checks against observed behaviour.
 
 ### 3.1 Identification and Acquisition
 

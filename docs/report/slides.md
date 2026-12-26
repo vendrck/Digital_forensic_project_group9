@@ -1,6 +1,6 @@
 % IoT Forensics: A Smart Home Case Study
 % Network Forensics (HUST IT4450E) - Ha Minh Phong - Nguyen Dinh Khanh Nguyen
-% 2026-12-06
+% 2026-12-26
 
 # Why IoT forensics
 
@@ -9,12 +9,14 @@
 - Classical forensics assumes a seizable disk with a standard file system; IoT breaks that assumption.
 - This project: survey the field, then investigate a staged smart-home burglary end to end.
 
-# IoT forensics: the three-zone model
+# Zones and source categories
 
-- Device zone: the sensors and actuators themselves.
-- Network zone: the traffic between them (our primary focus; this is a network-forensics course).
-- Hub / cloud zone: the local hub, vendor cloud and companion app.
-- The investigation collects and correlates evidence from each zone and corroborates claims across them.
+- Oriwoh's 1-2-3 model splits the scene into zones: internal (devices, hub), perimeter (gateway, router), external (cloud).
+- Our case stays inside the internal zone and draws on three source categories of evidence:
+- Network: the traffic between devices (our primary focus; this is a network-forensics course).
+- Hub: the broker and Home Assistant, with their logs and state history.
+- Devices: each device's own event log and filesystem.
+- Claims are corroborated across source categories.
 
 # The main challenges (Chapter 3)
 
@@ -26,9 +28,9 @@
 
 # Frameworks, and why we used NIST SP 800-86
 
-- Most IoT frameworks (1-2-3 Zones, FAIoT, DFIF-IoT, FSAIoT, FoBI, Probe-IoT/FIF-IoT, IoTDots) are conceptual; few span all three zones with a working procedure.
+- Most IoT frameworks (1-2-3 Zones, FAIoT, DFIF-IoT, FSAIoT, FoBI, Probe-IoT/FIF-IoT, IoTDots) are conceptual; few span device, network and cloud evidence with a working procedure.
 - The field lacks a validated, end-to-end method.
-- We follow NIST SP 800-86 (collect, examine, analyse, report), order collection by RFC 3227, and map each phase onto the three zones.
+- We follow NIST SP 800-86 (collect, examine, analyse, report), order collection by RFC 3227, and apply each phase to the three source categories.
 
 # The testbed
 
@@ -58,7 +60,7 @@
 - Network: `tshark` recovers cleartext credentials and every command; Suricata flags the scan and the CONNECTs.
 - Hub: the Home Assistant recorder DB gives the lock state history; the broker log records the failed logins.
 - Device: each device's own event log confirms the commands locally.
-- All sources merged into one UTC timeline (863 rows), then reconstructed into event claims with evidence locators.
+- All sources merged into one UTC timeline (915 rows), then reconstructed into event claims with evidence locators.
 
 # Result: a measured reconstruction
 
@@ -84,7 +86,7 @@
 # What this does not prove
 
 - The broker is plaintext by design; results do not transfer to TLS-encrypted traffic.
-- The analysis assumes a capture was running beforehand; without forensic readiness that record would not exist.
+- The analysis assumes logging and capture were running beforehand; without forensic readiness the cover-up would leave only an erased snapshot.
 - All five devices in the scored run are simulated, so artefacts transfer in method, not in exact form.
 - Shared host clock hides real clock skew.
 - The reconstruction is scenario-aware of a known, staged incident; the 7/7 score does not measure detection of unseen techniques.
@@ -98,9 +100,9 @@
 
 # Conclusion
 
-- A smart-home intrusion staged and investigated end to end across three zones, under a verifiable chain of custody.
-- Full attack recovered, owner and attacker separated, cover-up exposed by the network capture.
-- The three-zone model and NIST SP 800-86 apply cleanly to a consumer smart home.
+- A smart-home intrusion staged and investigated end to end across three source categories, under a verifiable chain of custody.
+- Full attack recovered, owner and attacker separated, cover-up exposed by the broker log and the packet capture.
+- NIST SP 800-86 applies cleanly to a consumer smart home, though only the internal zone was examined.
 - The results depend on conditions real homes rarely provide; closing that gap is a matter of forensic readiness.
 
 # Demonstration
