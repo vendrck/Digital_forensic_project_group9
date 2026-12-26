@@ -40,20 +40,23 @@ about 130 MB package, owner user context `ac81acb6...`, owner unlock about 8 s b
 - **README.** The recall wording now matches the report (1.00 with Suricata, 6/7 without),
   and the security notes warn that the capture contains the HA owner password.
 
+## Evidence package
+
+The sealed package from the 2026-12-26 run is published as the GitHub release
+[`case-run-2026-12-26`](https://github.com/vendrck/Digital_forensic_project_group9/releases/tag/case-run-2026-12-26)
+(`evidence-case-2026-12-26.zip`, 46 MB, SHA-256 `e34d22c7...00ee99`, also in the release
+notes). The repository is public, and the capture inside contains the lab's HA owner
+password in cleartext; the user accepted that, as it is a lab-only password. Locally the
+package is at `evidence/case/` (git-ignored).
+
 ## Still open
 
 1. **Record the backup demo** (owner: the user). Run `scripts/demo.sh`; one clean run
    takes about 6 minutes, most of it Home Assistant start-up.
 2. **Rehearse the live demo** (owner: the team).
-3. **Publish the evidence package, or decide not to.** The sealed package from the
-   2026-12-26 run is in `evidence/case/` on that machine only (git-ignored). It was **not**
-   uploaded, because the repository is public and the capture (E1) contains the HA owner
-   password in cleartext. Options: rerun with a throwaway `HA_OWNER_PASS` and release that
-   package; keep the package private (e.g. a private release or shared drive); or release
-   it as-is if the password is disposable.
-4. **Questions for the lecturer** (from `PLAN.md` §8): final deadline, report length,
+3. **Questions for the lecturer** (from `PLAN.md` §8): final deadline, report length,
    mandated citation style.
-5. **Optional:** read the ACM DL pages for Meffert [11] and Dorai [18] and add the article
+4. **Optional:** read the ACM DL pages for Meffert [11] and Dorai [18] and add the article
    numbers back if the IEEE style requires them.
 
 The ESP32 is deliberately out of scope; it stays under future work in Chapter 7.
