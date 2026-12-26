@@ -32,7 +32,8 @@ if (( RESET )); then
   rm -rf analysis-out work evidence/case
   # Several artefacts (pcaps, HA .storage, broker data, device state) are written by
   # containers as root, so clean them from inside a throwaway root container.
-  docker run --rm -v "$ROOT:/w" alpine:3.20 sh -c '
+  # label=disable lets it reach the repo on SELinux hosts (see the Suricata note below).
+  docker run --rm --security-opt label=disable -v "$ROOT:/w" alpine:3.20 sh -c '
     rm -rf /w/evidence/pcap
     find /w/testbed/homeassistant/config -mindepth 1 -maxdepth 1 \
          ! -name configuration.yaml -exec rm -rf {} + 2>/dev/null || true
@@ -90,21 +91,27 @@ say "Analyse: MQTT (network)"
 say "Analyse: Home Assistant recorder DB (hub)"
 ./scripts/analysis/ha_timeline.py evidence/case/E4b/home-assistant_v2.db --out-dir analysis-out
 
+# label=disable: on SELinux hosts (e.g. Fedora) a container cannot read bind-mounted
+# files whose label it is not allowed (and :z cannot relabel FAT/exFAT or similar mounts).
+# The mounts are read-only inputs, so dropping label confinement here is low risk.
+# --runmode single: the SYN-scan rule uses a threshold (20 SYNs/10 s per source), and
+# with multiple worker threads the threshold count races, so the scan alert could land
+# at a later, unrelated SYN or not at all. One thread makes the alert deterministic.
 say "Analyse: Suricata (scan + MQTT CONNECT detection, via Docker)"
-docker run --rm \
+docker run --rm --security-opt label=disable \
   -v "$ROOT/work/E1:/pcap:ro" \
   -v "$ROOT/scripts/analysis/suricata:/rules:ro" \
   -v "$ROOT/analysis-out:/out" \
   jasonish/suricata:latest \
-  -r /pcap/capture.pcap -S /rules/scan-detect.rules -l /out -k none \
+  --runmode single -r /pcap/capture.pcap -S /rules/scan-detect.rules -l /out -k none \
   --set app-layer.protocols.mqtt.enabled=yes >/dev/null 2>&1 \
   && echo "suricata: eve.json + fast.log written" \
   || echo "(suricata step skipped)"
 
 say "Analyse: Zeek (connection logs, via Docker; best-effort)"
-docker run --rm -w /out \
+docker run --rm --security-opt label=disable -w /out \
   -v "$ROOT/work/E1:/pcap:ro" -v "$ROOT/analysis-out:/out" \
-  zeek/zeek:latest -C -r /pcap/capture.pcap >/dev/null 2>&1 \
+  zeek/zeek:latest zeek -C -r /pcap/capture.pcap >/dev/null 2>&1 \
   && echo "zeek: logs written" || echo "(zeek step skipped)"
 
 say "Build the unified timeline"
