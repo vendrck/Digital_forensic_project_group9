@@ -1,0 +1,98 @@
+[
+  {
+    "t_utc": "2026-12-26T16:40:54Z",
+    "item": "E1",
+    "actor": "analysis-lead",
+    "action": "copied",
+    "note": "working copy created and verified against manifest hash",
+    "to": "work/E1/capture.pcap"
+  },
+  {
+    "t_utc": "2026-12-26T16:40:54Z",
+    "item": "E4b",
+    "actor": "analysis-lead",
+    "action": "copied",
+    "note": "working copy created and verified against manifest hash",
+    "to": "work/E4b/home-assistant_v2.db"
+  },
+  {
+    "t_utc": "2026-12-27T19:34:57Z",
+    "item": "E1",
+    "actor": "re-analysis (Claude, for the project group)",
+    "action": "copied",
+    "note": "working copy created and verified against manifest hash",
+    "to": "work/E1/capture.pcap"
+  },
+  {
+    "t_utc": "2026-12-27T19:34:57Z",
+    "item": "E3b",
+    "actor": "re-analysis (Claude, for the project group)",
+    "action": "copied",
+    "note": "working copy created and verified against manifest hash",
+    "to": "work/E3b/mosquitto.log"
+  },
+  {
+    "t_utc": "2026-12-27T19:34:57Z",
+    "item": "E4b",
+    "actor": "re-analysis (Claude, for the project group)",
+    "action": "copied",
+    "note": "working copy created and verified against manifest hash",
+    "to": "work/E4b/home-assistant_v2.db"
+  },
+  {
+    "t_utc": "2026-12-27T19:34:57Z",
+    "item": "E4b-shm",
+    "actor": "re-analysis (Claude, for the project group)",
+    "action": "copied",
+    "note": "working copy created and verified against manifest hash",
+    "to": "work/E4b-shm/home-assistant_v2.db-shm"
+  },
+  {
+    "t_utc": "2026-12-27T19:34:57Z",
+    "item": "E4b-wal",
+    "actor": "re-analysis (Claude, for the project group)",
+    "action": "copied",
+    "note": "working copy created and verified against manifest hash",
+    "to": "work/E4b-wal/home-assistant_v2.db-wal"
+  },
+  {
+    "t_utc": "2026-12-27T19:34:57Z",
+    "item": "E5a",
+    "actor": "re-analysis (Claude, for the project group)",
+    "action": "copied",
+    "note": "working copy created and verified against manifest hash",
+    "to": "work/E5a/door-lock-events.log"
+  },
+  {
+    "t_utc": "2026-12-27T19:34:57Z",
+    "item": "E5b",
+    "actor": "re-analysis (Claude, for the project group)",
+    "action": "copied",
+    "note": "working copy created and verified against manifest hash",
+    "to": "work/E5b/motion-events.log"
+  },
+  {
+    "t_utc": "2026-12-27T19:34:57Z",
+    "item": "E5c",
+    "actor": "re-analysis (Claude, for the project group)",
+    "action": "copied",
+    "note": "working copy created and verified against manifest hash",
+    "to": "work/E5c/camera-events.log"
+  },
+  {
+    "t_utc": "2026-12-27T19:34:57Z",
+    "item": "E5d",
+    "actor": "re-analysis (Claude, for the project group)",
+    "action": "copied",
+    "note": "working copy created and verified against manifest hash",
+    "to": "work/E5d/plug-events.log"
+  },
+  {
+    "t_utc": "2026-12-27T19:34:58Z",
+    "item": "E5e",
+    "actor": "re-analysis (Claude, for the project group)",
+    "action": "copied",
+    "note": "working copy created and verified against manifest hash",
+    "to": "work/E5e/thermostat-events.log"
+  }
+]

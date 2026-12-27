@@ -1,0 +1,180 @@
+{
+  "ground_truth_seal": "PASS",
+  "counts": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 0,
+    "ground_truth_events": 7,
+    "reconstructed_events": 7
+  },
+  "detection": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "confusion_matrix": {
+    "actions": [
+      "clear_retained",
+      "credential_access",
+      "disable",
+      "scan",
+      "unlock"
+    ],
+    "matrix": {
+      "clear_retained": {
+        "clear_retained": 1,
+        "credential_access": 0,
+        "disable": 0,
+        "scan": 0,
+        "unlock": 0
+      },
+      "credential_access": {
+        "clear_retained": 0,
+        "credential_access": 1,
+        "disable": 0,
+        "scan": 0,
+        "unlock": 0
+      },
+      "disable": {
+        "clear_retained": 0,
+        "credential_access": 0,
+        "disable": 2,
+        "scan": 0,
+        "unlock": 0
+      },
+      "scan": {
+        "clear_retained": 0,
+        "credential_access": 0,
+        "disable": 0,
+        "scan": 1,
+        "unlock": 0
+      },
+      "unlock": {
+        "clear_retained": 0,
+        "credential_access": 0,
+        "disable": 0,
+        "scan": 0,
+        "unlock": 2
+      }
+    },
+    "missed": {
+      "clear_retained": 0,
+      "credential_access": 0,
+      "disable": 0,
+      "scan": 0,
+      "unlock": 0
+    },
+    "spurious": {
+      "clear_retained": 0,
+      "credential_access": 0,
+      "disable": 0,
+      "scan": 0,
+      "unlock": 0
+    }
+  },
+  "per_event": [
+    {
+      "gid": "G2",
+      "rid": "R2",
+      "action": "credential_access",
+      "target": "broker",
+      "dt_s": 0.0,
+      "actor_expected": "attacker",
+      "actor_reconstructed": "attacker",
+      "actor_correct": true,
+      "time_within_tight": true,
+      "src_fields_correct": "1/1"
+    },
+    {
+      "gid": "G6",
+      "rid": "R7",
+      "action": "clear_retained",
+      "target": "broker",
+      "dt_s": 0.414,
+      "actor_expected": "attacker",
+      "actor_reconstructed": "attacker",
+      "actor_correct": true,
+      "time_within_tight": true,
+      "src_fields_correct": "2/2"
+    },
+    {
+      "gid": "G3",
+      "rid": "R3",
+      "action": "disable",
+      "target": "motion_hall",
+      "dt_s": 0.716,
+      "actor_expected": "attacker",
+      "actor_reconstructed": "attacker",
+      "actor_correct": true,
+      "time_within_tight": true,
+      "src_fields_correct": "2/2"
+    },
+    {
+      "gid": "G4",
+      "rid": "R4",
+      "action": "disable",
+      "target": "cam_frontdoor",
+      "dt_s": 0.943,
+      "actor_expected": "attacker",
+      "actor_reconstructed": "attacker",
+      "actor_correct": true,
+      "time_within_tight": true,
+      "src_fields_correct": "2/2"
+    },
+    {
+      "gid": "G0",
+      "rid": "R5",
+      "action": "unlock",
+      "target": "frontdoor_lock",
+      "dt_s": 1.003,
+      "actor_expected": "owner",
+      "actor_reconstructed": "owner",
+      "actor_correct": true,
+      "time_within_tight": true,
+      "src_fields_correct": "1/2"
+    },
+    {
+      "gid": "G5",
+      "rid": "R6",
+      "action": "unlock",
+      "target": "frontdoor_lock",
+      "dt_s": 1.176,
+      "actor_expected": "attacker",
+      "actor_reconstructed": "attacker",
+      "actor_correct": true,
+      "time_within_tight": true,
+      "src_fields_correct": "2/2"
+    },
+    {
+      "gid": "G1",
+      "rid": "R1",
+      "action": "scan",
+      "target": "subnet-172.28.0.0/24",
+      "dt_s": 2.253,
+      "actor_expected": "attacker",
+      "actor_reconstructed": "attacker",
+      "actor_correct": true,
+      "time_within_tight": true,
+      "src_fields_correct": "1/1"
+    }
+  ],
+  "attribution": {
+    "matrix": {
+      "owner": {
+        "owner": 1,
+        "attacker": 0,
+        "other": 0
+      },
+      "attacker": {
+        "owner": 0,
+        "attacker": 6,
+        "other": 0
+      }
+    },
+    "accuracy": 1.0,
+    "correct": 7,
+    "total": 7
+  },
+  "missed_events": [],
+  "spurious_events": []
+}
