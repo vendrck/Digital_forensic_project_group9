@@ -30,6 +30,8 @@ ATTACKER_IP = "172.28.0.66"
 HA_IP = "172.28.0.20"
 DEVICE_IPS = {"172.28.0.31", "172.28.0.32", "172.28.0.33", "172.28.0.34", "172.28.0.35"}
 BROKER_IP = "172.28.0.10"
+# An HA state change further than this from the unlock publish is not its record.
+HA_MATCH_S = 5.0
 
 
 def _t(s):
@@ -167,7 +169,8 @@ def main():
     #   2. Hub context: the time-matched HA recorder state change carries a populated
     #      context_user_id => owner; empty context => attacker (direct MQTT action).
     # If the two checks disagree the event is flagged as conflicting rather than silently
-    # attributed by one signal alone.
+    # attributed by one signal alone. If HA recorded no state change within HA_MATCH_S of
+    # the publish, the second check is unavailable: a missing row is not an empty context.
     unlock_pub = [r for r in rows if r["action"] == "UNLOCK" and r["target"] == "frontdoor_lock"]
     lock_unlocked = sorted(
         [r for r in rows if r["action"] == "HA_STATE"
@@ -183,8 +186,12 @@ def main():
         first = min(group, key=lambda r: r["t_utc"])
         ev = [loc(r) for r in group[:2]]
         ctx = ""
-        cand = sorted(((i, h) for i, h in enumerate(lock_unlocked) if i not in used_ha),
-                      key=lambda ih: abs((_t(ih[1]["t_utc"]) - _t(first["t_utc"])).total_seconds()))
+
+        def gap(ih):
+            return abs((_t(ih[1]["t_utc"]) - _t(first["t_utc"])).total_seconds())
+
+        cand = sorted(((i, h) for i, h in enumerate(lock_unlocked)
+                       if i not in used_ha and gap((i, h)) <= HA_MATCH_S), key=gap)
         if cand:
             i, h = cand[0]
             used_ha.add(i)
@@ -192,7 +199,12 @@ def main():
             ctx = _detail(h).get("context_user_id") or ""
         actor_by_ctx = "owner" if ctx else "attacker"
         ctx_short = f"{ctx[:8]}..." if ctx else "empty"
-        if actor_by_ip == actor_by_ctx:
+        if not cand:
+            actor = actor_by_ip
+            conf = "medium"
+            basis = (f"network source ({first['host_ip']}) only: no HA state change within "
+                     f"{HA_MATCH_S:g} s of the publish, so the context_user_id check is unavailable")
+        elif actor_by_ip == actor_by_ctx:
             actor = actor_by_ip
             conf = "high"
             if actor == "owner":

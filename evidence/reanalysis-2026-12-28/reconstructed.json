@@ -1,0 +1,194 @@
+{
+  "schema": "reconstructed-v1",
+  "generated_by": "reconstruct.py",
+  "events": [
+    {
+      "rid": "R5",
+      "t_utc": "2026-12-26T16:40:11.003206+00:00",
+      "actor": "owner",
+      "action": "unlock",
+      "target": "frontdoor_lock",
+      "src": {
+        "ip": "172.28.0.20",
+        "mac": "",
+        "clientid": "1fb3K0FCPfwgo8U5764Mkf"
+      },
+      "evidence_actual": [
+        {
+          "item": "E1",
+          "locator": "analysis-out/mqtt_events.csv:212"
+        },
+        {
+          "item": "E4b",
+          "locator": "analysis-out/ha_states.csv:30"
+        }
+      ],
+      "actor_basis": "network source (172.28.0.20) is the HA host, and the time-matched HA state change carries an authenticated context_user_id (ac81acb6...)",
+      "confidence": "high"
+    },
+    {
+      "rid": "R1",
+      "t_utc": "2026-12-26T16:40:20.253272+00:00",
+      "actor": "attacker",
+      "action": "scan",
+      "target": "subnet-172.28.0.0/24",
+      "src": {
+        "ip": "172.28.0.66",
+        "mac": "",
+        "clientid": null
+      },
+      "evidence_actual": [
+        {
+          "item": "E1",
+          "locator": "analysis-out/eve.json:429"
+        }
+      ],
+      "actor_basis": "IDS SYN-scan alerts from 172.28.0.66 across 1 target host(s) in the capture (E1)",
+      "confidence": "medium"
+    },
+    {
+      "rid": "R2",
+      "t_utc": "2026-12-26T16:40:22.000000+00:00",
+      "actor": "attacker",
+      "action": "brute_force",
+      "target": "broker",
+      "src": {
+        "ip": "172.28.0.66",
+        "mac": "",
+        "clientid": null
+      },
+      "evidence_actual": [
+        {
+          "item": "E3b",
+          "locator": "work/E3b/mosquitto.log:407"
+        },
+        {
+          "item": "E3b",
+          "locator": "work/E3b/mosquitto.log:410"
+        },
+        {
+          "item": "E3b",
+          "locator": "work/E3b/mosquitto.log:413"
+        },
+        {
+          "item": "E1",
+          "locator": "analysis-out/mqtt_events.csv:223"
+        },
+        {
+          "item": "E1",
+          "locator": "analysis-out/mqtt_events.csv:225"
+        }
+      ],
+      "actor_basis": "repeated MQTT auth failures in the broker log (E3b); the CONNECT attempts from 172.28.0.66 observed in the capture (E1)",
+      "confidence": "high"
+    },
+    {
+      "rid": "R3",
+      "t_utc": "2026-12-26T16:40:26.715721+00:00",
+      "actor": "attacker",
+      "action": "disable",
+      "target": "motion_hall",
+      "src": {
+        "ip": "172.28.0.66",
+        "mac": "",
+        "clientid": "atk-cli"
+      },
+      "evidence_actual": [
+        {
+          "item": "E1",
+          "locator": "analysis-out/mqtt_events.csv:245"
+        },
+        {
+          "item": "E5b",
+          "locator": "work/E5b/motion-events.log:3"
+        }
+      ],
+      "actor_basis": "DISABLE published from the attacker in the capture (E1) and recorded in the device's own event log (E5)",
+      "confidence": "high"
+    },
+    {
+      "rid": "R4",
+      "t_utc": "2026-12-26T16:40:28.943179+00:00",
+      "actor": "attacker",
+      "action": "disable",
+      "target": "cam_frontdoor",
+      "src": {
+        "ip": "172.28.0.66",
+        "mac": "",
+        "clientid": "atk-cli"
+      },
+      "evidence_actual": [
+        {
+          "item": "E1",
+          "locator": "analysis-out/mqtt_events.csv:253"
+        },
+        {
+          "item": "E5c",
+          "locator": "work/E5c/camera-events.log:3"
+        }
+      ],
+      "actor_basis": "DISABLE published from the attacker in the capture (E1) and recorded in the device's own event log (E5)",
+      "confidence": "high"
+    },
+    {
+      "rid": "R6",
+      "t_utc": "2026-12-26T16:40:31.175955+00:00",
+      "actor": "attacker",
+      "action": "unlock",
+      "target": "frontdoor_lock",
+      "src": {
+        "ip": "172.28.0.66",
+        "mac": "",
+        "clientid": "atk-cli"
+      },
+      "evidence_actual": [
+        {
+          "item": "E1",
+          "locator": "analysis-out/mqtt_events.csv:261"
+        },
+        {
+          "item": "E4b",
+          "locator": "analysis-out/ha_states.csv:33"
+        }
+      ],
+      "actor_basis": "network source (172.28.0.66) is not the HA host, and the time-matched HA state change carries no authenticated context_user_id",
+      "confidence": "high"
+    },
+    {
+      "rid": "R7",
+      "t_utc": "2026-12-26T16:40:33.413645+00:00",
+      "actor": "attacker",
+      "action": "clear_retained",
+      "target": "broker",
+      "src": {
+        "ip": "172.28.0.66",
+        "mac": "",
+        "clientid": "atk-cli"
+      },
+      "evidence_actual": [
+        {
+          "item": "E1",
+          "locator": "analysis-out/mqtt_events.csv:269"
+        },
+        {
+          "item": "E1",
+          "locator": "analysis-out/mqtt_events.csv:274"
+        },
+        {
+          "item": "E1",
+          "locator": "analysis-out/mqtt_events.csv:279"
+        },
+        {
+          "item": "E1",
+          "locator": "analysis-out/mqtt_events.csv:284"
+        },
+        {
+          "item": "E1",
+          "locator": "analysis-out/mqtt_events.csv:289"
+        }
+      ],
+      "actor_basis": "zero-length retained PUBLISH on state topics; E3a retained snapshot empty",
+      "confidence": "high"
+    }
+  ]
+}
