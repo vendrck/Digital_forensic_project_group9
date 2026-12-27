@@ -73,7 +73,7 @@
 
 - The owner's unlock is published from the Home Assistant host; the attacker's from `172.28.0.66`.
 - The recorder stores a user context on the owner's unlock that links it to the authenticated owner account in the auth store; the attacker's unlock carries none.
-- The hub and the network independently agree on the owner-versus-attacker distinction, which makes the attribution multi-source.
+- The script attributes each unlock by its network source, then independently verifies against the HA user ID; both checks agree, confirming the attribution across two source categories.
 - Attribution identifies a host and a credentialed session, not a person; addresses and client identifiers can be spoofed.
 
 # Finding: the cover-up

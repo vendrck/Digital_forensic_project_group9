@@ -162,8 +162,13 @@ def main():
                   _dedup(ev), basis)
 
     # ---- G0 & G5 unlock: one claim per distinct actor, frontdoor_lock ----
+    # Attribution uses two independent checks and requires both to agree:
+    #   1. Network source: published from the HA host (.20) => owner; from .66 => attacker.
+    #   2. Hub context: the time-matched HA recorder state change carries a populated
+    #      context_user_id => owner; empty context => attacker (direct MQTT action).
+    # If the two checks disagree the event is flagged as conflicting rather than silently
+    # attributed by one signal alone.
     unlock_pub = [r for r in rows if r["action"] == "UNLOCK" and r["target"] == "frontdoor_lock"]
-    # HA 'unlocked' state rows, time-ordered, for one-to-one hub-zone corroboration.
     lock_unlocked = sorted(
         [r for r in rows if r["action"] == "HA_STATE"
          and "frontdoor" in r["target"].replace("_", "") and "lock" in r["target"]
@@ -173,11 +178,10 @@ def main():
     for r in unlock_pub:
         by_actor[r["actor"]].append(r)
     used_ha = set()
-    for actor in sorted(by_actor, key=lambda a: min(x["t_utc"] for x in by_actor[a])):
-        group = by_actor[actor]
+    for actor_by_ip in sorted(by_actor, key=lambda a: min(x["t_utc"] for x in by_actor[a])):
+        group = by_actor[actor_by_ip]
         first = min(group, key=lambda r: r["t_utc"])
         ev = [loc(r) for r in group[:2]]
-        # attach the HA 'unlocked' row CLOSEST IN TIME to this publish, each used once.
         ctx = ""
         cand = sorted(((i, h) for i, h in enumerate(lock_unlocked) if i not in used_ha),
                       key=lambda ih: abs((_t(ih[1]["t_utc"]) - _t(first["t_utc"])).total_seconds()))
@@ -186,16 +190,28 @@ def main():
             used_ha.add(i)
             ev.append(loc(h))
             ctx = _detail(h).get("context_user_id") or ""
-        if actor == "owner":
-            basis = ("published from the Home Assistant host; the time-matched HA state change "
-                     "carries an authenticated context_user_id"
-                     + (f" ({ctx[:8]}...)" if ctx else ""))
+        actor_by_ctx = "owner" if ctx else "attacker"
+        ctx_short = f"{ctx[:8]}..." if ctx else "empty"
+        if actor_by_ip == actor_by_ctx:
+            actor = actor_by_ip
+            conf = "high"
+            if actor == "owner":
+                basis = (f"network source ({first['host_ip']}) is the HA host, and the "
+                         "time-matched HA state change carries an authenticated "
+                         f"context_user_id ({ctx_short})")
+            else:
+                basis = (f"network source ({first['host_ip']}) is not the HA host, and the "
+                         "time-matched HA state change carries no authenticated context_user_id")
         else:
-            basis = ("published directly from a non-hub host; the time-matched HA state change "
-                     "carries no authenticated context_user_id")
+            actor = actor_by_ip
+            conf = "low"
+            basis = (f"CONFLICT: network source ({first['host_ip']}) suggests {actor_by_ip}, "
+                     f"but HA context_user_id suggests {actor_by_ctx} "
+                     f"(ctx={ctx_short}); "
+                     "attributed by network source, flagged for manual review")
         claim(first["t_utc"], actor, "unlock", "frontdoor_lock",
               {"ip": first["host_ip"], "mac": "", "clientid": first.get("client_id") or None},
-              _dedup(ev), basis)
+              _dedup(ev), basis, confidence=conf)
 
     # ---- G6 clear_retained: RETAIN_CLEAR publishes ----
     clears = [r for r in rows if r["action"] == "RETAIN_CLEAR"]

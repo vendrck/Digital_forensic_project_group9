@@ -82,14 +82,18 @@ say "Tamper demonstration (one-byte flip on a throwaway copy)"
 ./scripts/verify.py --manifest evidence/case/manifest.json --demo-tamper E1
 
 say "Check out working copies"
-./scripts/ledger.py checkout --manifest evidence/case/manifest.json --id E1
-./scripts/ledger.py checkout --manifest evidence/case/manifest.json --id E4b
+for item in E1 E3b E4b E4b-shm E4b-wal E5a E5b E5c E5d E5e; do
+  ./scripts/ledger.py checkout --manifest evidence/case/manifest.json --id "$item"
+done
+# SQLite expects the WAL and SHM next to the main DB file.
+cp work/E4b-wal/home-assistant_v2.db-wal work/E4b/
+cp work/E4b-shm/home-assistant_v2.db-shm work/E4b/
 
 say "Analyse: MQTT (network)"
 ./scripts/analysis/mqtt_extract.py work/E1/capture.pcap --out-dir analysis-out
 
 say "Analyse: Home Assistant recorder DB (hub)"
-./scripts/analysis/ha_timeline.py evidence/case/E4b/home-assistant_v2.db --out-dir analysis-out
+./scripts/analysis/ha_timeline.py work/E4b/home-assistant_v2.db --out-dir analysis-out
 
 # label=disable: on SELinux hosts (e.g. Fedora) a container cannot read bind-mounted
 # files whose label it is not allowed (and :z cannot relabel FAT/exFAT or similar mounts).
@@ -119,7 +123,7 @@ EVE=(); [[ -f analysis-out/eve.json ]] && EVE=(--eve analysis-out/eve.json)
 FAST=(); [[ -f analysis-out/fast.log ]] && FAST=(--fast analysis-out/fast.log)
 ./scripts/analysis/build_timeline.py --out-dir analysis-out \
   --mqtt analysis-out/mqtt_events.csv --ha analysis-out/ha_states.csv \
-  --device "evidence/case/E5/*-events.log" --broker evidence/case/E3b/mosquitto.log \
+  --device "work/E5?/*-events.log" --broker work/E3b/mosquitto.log \
   "${EVE[@]}" "${FAST[@]}"
 
 say "Blind reconstruction"
